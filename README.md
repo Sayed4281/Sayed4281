@@ -1,94 +1,56 @@
-<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
-
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Sayed Shahloob P</strong>
-</h1>
-
-<h3>Frontend Engineer & Full Stack Developer | React • Flutter • Node.js • AI Integration</h3>
-
-<div align="left">
-  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
-
-  <p>
-    I am a results-driven developer focused on building scalable architecture and user-centric interfaces. 
-    Currently a <b>Jr. Software Developer at Hirush Global LLP</b>, leading React.js and Next.js projects with a focus on AI/ML integration.
-  </p>
-  
-  <p>
-    From enterprise CRM systems to IoT-based health monitoring apps, I bridge the gap between complex backend logic and seamless frontend experiences.
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/🌍_Malappuram,_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:sayedshahloobpofficial@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-1e1e2e?style=for-the-badge" /></a>
-    <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
-  </p>
-
-<h3>🌐 Socials</h3>
-  
-<p align="left">
-  <a href="https://www.linkedin.com/in/er-sayed-shahloob-p/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Sayed4281">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://sayedshahloobp-portfolio.vercel.app/#home">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D11,100:243044&height=170&section=header&text=Sayed%20Shahloob%20P&fontSize=42&fontColor=FFFFFF&fontAlignY=40" alt="Sayed Shahloob P" />
 </p>
 
-  <img src="https://komarev.com/ghpvc/?username=your-github-username&style=flat-square&color=blue" alt="Profile Visit"/>
-</div>
-
-<br clear="all" />
-
-## 🛠️ Tech Stack
+<h1 align="center">Full-Stack Software Developer</h1>
+<p align="center"><strong>ERP &amp; HRMS · Business Applications · Technical Project Delivery</strong></p>
 
 <p align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>💻 Languages</h3>
- <img src="https://skillicons.dev/icons?i=html,css,js,ts,dart,python" />
-<br/><br/>
-</td>
-<td width="50%" align="center">
-   <h3>📚 Frameworks & Libraries</h3>
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,nodejs,express,tailwind,redux,django" />
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-  <h3>🗄️ Databases & Cloud</h3>
-    <img src="https://skillicons.dev/icons?i=mongodb,firebase,postgresql,mysql" />
-<br/><br/>
-</td>
-<td width="50%" align="center">
-    <h3>🧰 Tools & SEO</h3>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,gcp" />
-</td>
-</tr>
-</table>
+  <a href="https://sayedshahloobp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B8F83D?style=for-the-badge&amp;logoColor=0B0D11" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/er-sayed-shahloob-p/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sayedshahloobpofficial@gmail.com"><img src="https://img.shields.io/badge/Email-243044?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
-## 🚀 Featured Projects
+## About me
 
-* **NeuVitX - Health Monitoring** 🏥: Research project presented at **ICETI4T 2025**. Integrated IoT hardware with a Flutter mobile app for real-time vital signs monitoring.
-* **Enterprise CRM & Management** 📊: Engineered high-performance CRM and Restaurant Management Systems using **React.js, Node.js, and PostgreSQL**.
-* **ShopSmart - Expense Tracker** 💰: Comprehensive budget forecasting application with intelligent categorization and **Machine Learning**.
-* **Attendance Management PWA** 📍: Built a Progressive Web App for offline tracking with **Geolocation (GPS) integration**.
-* **Student Management System** 🎓: Flutter-based system for student records, attendance, and grade management using SQL and QR codes.
+I'm **Sayed Shahloob P**, a Junior Software Engineer at **Hirush Global LLP** in Kerala, India. I build software for day-to-day business operations: HR and attendance workflows, room bookings, and financial reporting.
 
-## 🏆 Achievements
+My work spans **backend APIs, database design, and full-stack features**. I also help turn requirements into releases by coordinating tasks, reviewing code, mentoring interns, and supporting user acceptance testing.
 
-* **Research Publication**: Presented NeuVitX Health Monitoring System at the **ICETI4T 2025 Conference**.
-* **Academic Excellence**: B.Tech in CS Engineering with **8.08 CGPA** from MEA Engineering College.
-* **Leadership**: **NSS Dream House Project Coordinator** - successfully completed 5 houses.
-* **Professional Growth**: Currently holding 4 active positions across development and SEO analysis.
+## Featured engineering work
 
+| Project | Problem and my contribution |
+| :--- | :--- |
+| **Hirush ERP** | Helped bring workforce and business workflows into one system. Built backend APIs and relational data features for ERP modules, and coordinated development tasks, reviews, and release testing. |
+| **Brookvalley HMS** | Worked on booking and accounting workflows. Designed database-level safeguards to prevent overlapping reservations rather than relying on the booking screen alone. |
+| **Company Finance Tracker** | Built a PWA for income, expenses, and bank/cash transfers. Used integer paise for accurate currency calculations and implemented transaction history and report exports. |
 
-<p align="center">
-  <i>"Building the future with code and precision."</i>
-</p>
+[Explore the projects in my portfolio →](https://sayedshahloobp-portfolio.vercel.app/projects)  
+Client source code is not included in my public repositories.
+
+## Public repositories
+
+| Project | What you'll find |
+| :--- | :--- |
+| [**Developer Portfolio**](https://github.com/Sayed4281/my-portfolio) | A Next.js and TypeScript portfolio with project write-ups, career history, and a downloadable CV. |
+| [**NeuVitX**](https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM) | A team research prototype that combines IoT sensors with a Flutter app to monitor glucose infusion and vital signs. |
+| [**ShopSmart**](https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget) | A team Flutter project exploring price comparison, household expense tracking, and forecasting. |
+
+## Tech stack
+
+![Next.js](https://img.shields.io/badge/Next.js-0B0D11?style=flat-square&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-243044?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-243044?style=flat-square&logo=typescript)
+![Node.js](https://img.shields.io/badge/Node.js-243044?style=flat-square&logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243044?style=flat-square&logo=postgresql)
+![Prisma](https://img.shields.io/badge/Prisma-243044?style=flat-square&logo=prisma)
+
+I also work with **Express, REST APIs, Tailwind CSS, Supabase, and Firebase**.
+
+## Highlights
+
+- **Research:** Presented the NeuVitX team project at **ICETI4T 2025**.
+- **Education:** B.Tech in Computer Science and Engineering, **8.08 CGPA**.
+- **Community:** Coordinated the NSS Dream House initiative, which completed **five homes**.
+
+Open to connecting with people who build software for real operational problems. [Say hello on LinkedIn](https://www.linkedin.com/in/er-sayed-shahloob-p/).
