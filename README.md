@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Full-Stack Software Developer</h1>
-<p align="center"><strong>ERP &amp; HRMS · Business Applications · Technical Project Delivery</strong></p>
+<p align="center"><strong>ERP &amp; HRMS · CMS &amp; Web Applications · Technical Project Delivery</strong></p>
 
 <p align="center">
   <a href="https://sayedshahloobp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B8F83D?style=for-the-badge&amp;logoColor=0B0D11" alt="Portfolio" /></a>
@@ -13,19 +13,51 @@
 
 ## About me
 
-I'm **Sayed Shahloob P**, a Junior Software Engineer at **Hirush Global LLP** in Kerala, India. I build software for day-to-day business operations: HR and attendance workflows, room bookings, and financial reporting.
+I'm **Sayed Shahloob P**, a Junior Software Engineer at **Hirush Global LLP** in Kerala, India. I build software for day-to-day business operations: HR and attendance workflows, room bookings, and financial reporting. I also build websites with content management tools that non-technical teams can use.
 
 My work spans **backend APIs, database design, and full-stack features**. I also help turn requirements into releases by coordinating tasks, reviewing code, mentoring interns, and supporting user acceptance testing.
 
 ## Featured engineering work
 
-| Project | Problem and my contribution |
-| :--- | :--- |
-| **Hirush ERP** | Helped bring workforce and business workflows into one system. Built backend APIs and relational data features for ERP modules, and coordinated development tasks, reviews, and release testing. |
-| **Brookvalley HMS** | Worked on booking and accounting workflows. Designed database-level safeguards to prevent overlapping reservations rather than relying on the booking screen alone. |
-| **Company Finance Tracker** | Built a PWA for income, expenses, and bank/cash transfers. Used integer paise for accurate currency calculations and implemented transaction history and report exports. |
+### Hirush ERP · Enterprise operations platform
 
-[Explore the projects in my portfolio →](https://sayedshahloobp-portfolio.vercel.app/projects)  
+**Problem:** Workforce records, attendance, approvals, and business operations need to stay consistent while different teams work with different permissions.
+
+**My contribution**
+- Built backend APIs and relational data features for ERP modules spanning workforce management, attendance, and approval workflows.
+- Implemented role-based access controls so permissions are enforced on the server, not just by hiding actions in the UI.
+- Helped turn operational requirements into deliverable features. Coordinated tasks, reviewed code, mentored interns, and supported user acceptance testing and releases.
+
+**Engineering focus:** REST APIs · PostgreSQL · Prisma · Next.js · Role-based access
+
+### Brookvalley HMS · Hotel booking & accounting
+
+**Problem:** Two staff members can try to book the same room at the same time. A check in the booking form alone cannot protect against that.
+
+**My contribution**
+- Built features for booking and accounting, including room availability workflows.
+- Used a PostgreSQL transaction with locking to check for overlaps and create the booking together. This keeps concurrent requests from relying on stale availability shown in the UI.
+
+**Engineering focus:** Next.js · TypeScript · Supabase PostgreSQL · Database transactions
+
+### Company Finance Tracker · Internal finance PWA
+
+**Problem:** Cash and bank accounts need to stay in sync when staff record income, expenses, and transfers.
+
+**My contribution**
+- Built the ledger, account transfers, dashboard, and report exports.
+- Stored monetary amounts as integer paise rather than floating-point rupee values, and used Firestore transactions to update both sides of a transfer together.
+
+**Engineering focus:** React · TypeScript · Firebase/Firestore · PWA
+
+## Websites & CMS
+
+I build public-facing websites with admin workflows that let clients update content without a code change or a developer-led deployment.
+
+- **Lere Academy CMS:** Course catalogue and lesson content, homepage banners, and gallery management.
+- **What I focus on:** Structuring content for reuse, making everyday updates clear for non-technical editors, and keeping the admin workflow separate from the public site.
+
+[Explore my portfolio projects →](https://sayedshahloobp-portfolio.vercel.app/projects)  
 Client source code is not included in my public repositories.
 
 ## Public repositories
