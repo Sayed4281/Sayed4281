@@ -50,23 +50,30 @@ My work spans **backend APIs, database design, and full-stack features**. I also
 
 **Engineering focus:** React · TypeScript · Firebase/Firestore · PWA
 
+### NeuVitX · IoT health monitoring research
+
+A team prototype that paired sensors with a Flutter app to monitor glucose infusion and vital signs. The project was presented at ICETI4T 2025. **Stack:** Flutter, Dart, Firebase, Raspberry Pi.
+
+[View the NeuVitX repository](https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM)
+
+### ShopSmart · Household budgeting and forecasting
+
+A team project combining price comparison, purchase tracking, and household expense forecasting. **Stack:** Flutter, Dart, Firebase, Python, Flask.
+
+[View the ShopSmart repository](https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget)
+
+### Developer portfolio · Website and case studies
+
+My portfolio brings together project write-ups, career history, and a downloadable CV. **Stack:** Next.js, React, TypeScript, Tailwind CSS.
+
+[Live portfolio](https://sayedshahloobp-portfolio.vercel.app/) · [Source repository](https://github.com/Sayed4281/my-portfolio)
+
 ## Websites & CMS
 
-I build public-facing websites with admin workflows that let clients update content without a code change or a developer-led deployment.
-
-- **Lere Academy CMS:** Course catalogue and lesson content, homepage banners, and gallery management.
-- **What I focus on:** Structuring content for reuse, making everyday updates clear for non-technical editors, and keeping the admin workflow separate from the public site.
+I build responsive websites and admin tools that let non-technical editors manage content without changing code. My CMS work includes structuring page and media content, keeping public pages separate from the editor workflow, and making common updates straightforward.
 
 [Explore my portfolio projects →](https://sayedshahloobp-portfolio.vercel.app/projects)  
 Client source code is not included in my public repositories.
-
-## Public repositories
-
-| Project | What you'll find |
-| :--- | :--- |
-| [**Developer Portfolio**](https://github.com/Sayed4281/my-portfolio) | A Next.js and TypeScript portfolio with project write-ups, career history, and a downloadable CV. |
-| [**NeuVitX**](https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM) | A team research prototype that combines IoT sensors with a Flutter app to monitor glucose infusion and vital signs. |
-| [**ShopSmart**](https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget) | A team Flutter project exploring price comparison, household expense tracking, and forecasting. |
 
 ## Tech stack
 
@@ -77,7 +84,16 @@ Client source code is not included in my public repositories.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243044?style=flat-square&logo=postgresql)
 ![Prisma](https://img.shields.io/badge/Prisma-243044?style=flat-square&logo=prisma)
 
-I also work with **Express, REST APIs, Tailwind CSS, Supabase, and Firebase**.
+| Area | Technologies & practices |
+| :--- | :--- |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3 |
+| **Backend** | Node.js, Express.js, REST APIs, authentication, RBAC, WebSockets |
+| **Databases** | PostgreSQL, MongoDB, Firebase Firestore, Supabase |
+| **ORM & state management** | Prisma, Redux Toolkit |
+| **Cloud & deployment** | AWS, Docker, Vercel, Cloudflare, Firebase |
+| **Engineering** | Git, GitHub, API integration, PWA, responsive design, testing, UAT, Agile/Scrum |
+| **SEO & design** | Technical SEO, JSON-LD, Google Search Console, Core Web Vitals, Figma |
+| **Tools used in team projects** | Flutter, Dart, Python, Flask, Raspberry Pi |
 
 ## Highlights
 
