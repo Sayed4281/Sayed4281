@@ -1,104 +1,91 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D11,100:243044&height=170&section=header&text=Sayed%20Shahloob%20P&fontSize=42&fontColor=FFFFFF&fontAlignY=40" alt="Sayed Shahloob P" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0D11,100:243044&amp;height=160&amp;section=header&amp;text=Sayed%20Shahloob%20P&amp;fontSize=40&amp;fontColor=FFFFFF&amp;fontAlignY=40" alt="Sayed Shahloob P" />
 </p>
 
 <h1 align="center">Full-Stack Software Developer</h1>
-<p align="center"><strong>ERP &amp; HRMS · CMS &amp; Web Applications · Technical Project Delivery</strong></p>
+<p align="center"><strong>ERP &amp; HRMS · Websites &amp; CMS · Technical Project Delivery</strong></p>
 
 <p align="center">
-  <a href="https://sayedshahloobp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B8F83D?style=for-the-badge&amp;logoColor=0B0D11" alt="Portfolio" /></a>
+  <a href="https://sayedshahloobp-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-B8F83D?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/er-sayed-shahloob-p/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sayedshahloobpofficial@gmail.com"><img src="https://img.shields.io/badge/Email-243044?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
-## About me
-
-I'm **Sayed Shahloob P**, a Junior Software Engineer at **Hirush Global LLP** in Kerala, India. I build software for day-to-day business operations: HR and attendance workflows, room bookings, and financial reporting. I also build websites with content management tools that non-technical teams can use.
-
-My work spans **backend APIs, database design, and full-stack features**. I also help turn requirements into releases by coordinating tasks, reviewing code, mentoring interns, and supporting user acceptance testing.
+I'm a **Junior Software Engineer at Hirush Global LLP** in Kerala, India. I build software for business operations, contribute to technical delivery, and mentor interns. I also build websites and CMS tools that let non-technical teams update their own content.
 
 ## Featured engineering work
 
-### Hirush ERP · Enterprise operations platform
+### Hirush ERP
 
-**Problem:** Workforce records, attendance, approvals, and business operations need to stay consistent while different teams work with different permissions.
+<a href="https://sayedshahloobp-portfolio.vercel.app/projects"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:142138,100:284569&amp;height=115&amp;section=header&amp;text=Hirush%20ERP&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="Hirush ERP project cover" /></a>
 
-**My contribution**
-- Built backend APIs and relational data features for ERP modules spanning workforce management, attendance, and approval workflows.
-- Implemented role-based access controls so permissions are enforced on the server, not just by hiding actions in the UI.
-- Helped turn operational requirements into deliverable features. Coordinated tasks, reviewed code, mentored interns, and supported user acceptance testing and releases.
+**Enterprise operations** · Built APIs and database features for workforce and approval workflows, and coordinated reviews, testing, and delivery.
 
-**Engineering focus:** REST APIs · PostgreSQL · Prisma · Next.js · Role-based access
+[Portfolio write-up](https://sayedshahloobp-portfolio.vercel.app/projects)
 
-### Brookvalley HMS · Hotel booking & accounting
+### Brookvalley HMS
 
-**Problem:** Two staff members can try to book the same room at the same time. A check in the booking form alone cannot protect against that.
+<a href="https://sayedshahloobp-portfolio.vercel.app/projects"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:142138,100:21514C&amp;height=115&amp;section=header&amp;text=Brookvalley%20HMS&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="Brookvalley HMS project cover" /></a>
 
-**My contribution**
-- Built features for booking and accounting, including room availability workflows.
-- Used a PostgreSQL transaction with locking to check for overlaps and create the booking together. This keeps concurrent requests from relying on stale availability shown in the UI.
+**Hotel booking & accounting** · Built booking and accounting features. Used database transactions and locking to guard against overlapping reservations.
 
-**Engineering focus:** Next.js · TypeScript · Supabase PostgreSQL · Database transactions
+[Portfolio write-up](https://sayedshahloobp-portfolio.vercel.app/projects)
 
-### Company Finance Tracker · Internal finance PWA
+### Company Finance Tracker
 
-**Problem:** Cash and bank accounts need to stay in sync when staff record income, expenses, and transfers.
+<a href="https://sayedshahloobp-portfolio.vercel.app/projects"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:15243B,100:3C4868&amp;height=115&amp;section=header&amp;text=Company%20Finance%20Tracker&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="Company Finance Tracker project cover" /></a>
 
-**My contribution**
-- Built the ledger, account transfers, dashboard, and report exports.
-- Stored monetary amounts as integer paise rather than floating-point rupee values, and used Firestore transactions to update both sides of a transfer together.
+**Internal finance PWA** · Built a ledger for income, expenses, and account transfers. Used integer paise and atomic Firestore transactions.
 
-**Engineering focus:** React · TypeScript · Firebase/Firestore · PWA
+[Portfolio write-up](https://sayedshahloobp-portfolio.vercel.app/projects)
 
-### NeuVitX · IoT health monitoring research
+## Public projects
 
-A team prototype that paired sensors with a Flutter app to monitor glucose infusion and vital signs. The project was presented at ICETI4T 2025. **Stack:** Flutter, Dart, Firebase, Raspberry Pi.
+### NeuVitX
 
-[View the NeuVitX repository](https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM)
+<a href="https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:142138,100:3D426D&amp;height=115&amp;section=header&amp;text=NeuVitX&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="NeuVitX project cover" /></a>
 
-### ShopSmart · Household budgeting and forecasting
+**IoT research** · Team prototype combining sensors and a Flutter app to monitor glucose infusion and vital signs. Presented at ICETI4T 2025.
 
-A team project combining price comparison, purchase tracking, and household expense forecasting. **Stack:** Flutter, Dart, Firebase, Python, Flask.
+[Public source](https://github.com/Sayed4281/NEUVITX_AUTOMATIC-GLUCOSE-AND-VITAL-SIGN-MONITORING-SYSTEM)
 
-[View the ShopSmart repository](https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget)
+### ShopSmart
 
-### Developer portfolio · Website and case studies
+<a href="https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:172138,100:3D5667&amp;height=115&amp;section=header&amp;text=ShopSmart&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="ShopSmart project cover" /></a>
 
-My portfolio brings together project write-ups, career history, and a downloadable CV. **Stack:** Next.js, React, TypeScript, Tailwind CSS.
+**Budgeting app** · Team Flutter project exploring price comparison, expense tracking, and forecasting.
 
-[Live portfolio](https://sayedshahloobp-portfolio.vercel.app/) · [Source repository](https://github.com/Sayed4281/my-portfolio)
+[Public source](https://github.com/Sayed4281/ShopSmart-An-Intelligent-Expense-Reduction-App-for-Household-Budget)
 
-## Websites & CMS
+### Developer Portfolio
 
-I build responsive websites and admin tools that let non-technical editors manage content without changing code. My CMS work includes structuring page and media content, keeping public pages separate from the editor workflow, and making common updates straightforward.
+<a href="https://sayedshahloobp-portfolio.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0D11,100:3B4A60&amp;height=115&amp;section=header&amp;text=Developer%20Portfolio&amp;fontSize=31&amp;fontColor=FFFFFF" width="100%" alt="Developer Portfolio project cover" /></a>
 
-[Explore my portfolio projects →](https://sayedshahloobp-portfolio.vercel.app/projects)  
-Client source code is not included in my public repositories.
+**Next.js portfolio** · My project write-ups, experience, and downloadable CV.
+
+[Live site](https://sayedshahloobp-portfolio.vercel.app/)
+
+[Portfolio source code](https://github.com/Sayed4281/my-portfolio)
 
 ## Tech stack
 
-![Next.js](https://img.shields.io/badge/Next.js-0B0D11?style=flat-square&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-243044?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-243044?style=flat-square&logo=typescript)
-![Node.js](https://img.shields.io/badge/Node.js-243044?style=flat-square&logo=nodedotjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243044?style=flat-square&logo=postgresql)
-![Prisma](https://img.shields.io/badge/Prisma-243044?style=flat-square&logo=prisma)
+**Frontend & mobile**  
+![Next.js](https://img.shields.io/badge/Next.js-243044?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-243044?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-243044?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-243044?style=flat-square&logo=javascript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-243044?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-243044?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-243044?style=flat-square&logo=css&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-243044?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-243044?style=flat-square&logo=dart&logoColor=white)
 
-| Area | Technologies & practices |
-| :--- | :--- |
-| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3 |
-| **Backend** | Node.js, Express.js, REST APIs, authentication, RBAC, WebSockets |
-| **Databases** | PostgreSQL, MongoDB, Firebase Firestore, Supabase |
-| **ORM & state management** | Prisma, Redux Toolkit |
-| **Cloud & deployment** | AWS, Docker, Vercel, Cloudflare, Firebase |
-| **Engineering** | Git, GitHub, API integration, PWA, responsive design, testing, UAT, Agile/Scrum |
-| **SEO & design** | Technical SEO, JSON-LD, Google Search Console, Core Web Vitals, Figma |
-| **Tools used in team projects** | Flutter, Dart, Python, Flask, Raspberry Pi |
+**Backend & data**  
+![Node.js](https://img.shields.io/badge/Node.js-243044?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-243044?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243044?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-243044?style=flat-square&logo=mongodb&logoColor=white) ![Firebase Firestore](https://img.shields.io/badge/Firebase%20Firestore-243044?style=flat-square&logo=firebase&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-243044?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-243044?style=flat-square&logo=prisma&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-243044?style=flat-square&logo=redux&logoColor=white)
 
-## Highlights
+**Cloud & workflow**  
+![AWS](https://img.shields.io/badge/AWS-243044?style=flat-square&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-243044?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-243044?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-243044?style=flat-square&logo=cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-243044?style=flat-square&logo=firebase&logoColor=white) ![Git](https://img.shields.io/badge/Git-243044?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-243044?style=flat-square&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-243044?style=flat-square&logo=figma&logoColor=white) ![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-243044?style=flat-square&logo=googlesearchconsole&logoColor=white)
 
-- **Research:** Presented the NeuVitX team project at **ICETI4T 2025**.
-- **Education:** B.Tech in Computer Science and Engineering, **8.08 CGPA**.
-- **Community:** Coordinated the NSS Dream House initiative, which completed **five homes**.
+<details>
+<summary>Engineering practices and research tools</summary>
 
-Open to connecting with people who build software for real operational problems. [Say hello on LinkedIn](https://www.linkedin.com/in/er-sayed-shahloob-p/).
+- **Backend:** REST APIs, authentication, RBAC, WebSockets, API integration
+- **Delivery:** PWA, responsive design, testing, UAT, Agile/Scrum
+- **Web quality:** Technical SEO, JSON-LD, Core Web Vitals
+- **Team research:** Python, Flask, Raspberry Pi
+
+</details>
+
+**Highlights:** B.Tech in Computer Science and Engineering, 8.08 CGPA · ICETI4T 2025 research presentation · NSS Dream House project coordination
